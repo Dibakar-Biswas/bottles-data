@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "volume": 500,
+    "capacity": 500,
+    "material": "Plastic",
+    "price": 1.5,
+    "usageDuration": "6 months",
+    "weight": 50,
+    "features": ["BPA-free"],
+    "image": "https://example.com/images/aquafina.png"
+  },
+  {
+    "id": 2,
+    "brand": "Evian",
+    "volume": 750,
+    "capacity": 750,
+    "material": "Plastic",
+    "price": 2.5,
+    "usageDuration": "6 months",
+    "weight": 70,
+    "features": ["BPA-free", "Natural spring water"],
+    "image": "https://example.com/images/evian.png"
+  },
+  {
+    "id": 3,
+    "brand": "Nalgene",
+    "volume": 1000,
+    "capacity": 1000,
+    "material": "Plastic",
+    "price": 12.0,
+    "usageDuration": "2 years",
+    "weight": 150,
+    "features": ["Reusable", "BPA-free", "Durable"],
+    "image": "https://example.com/images/nalgene.png"
+  },
+  {
+    "id": 4,
+    "brand": "S’well",
+    "volume": 500,
+    "capacity": 500,
+    "material": "Stainless Steel",
+    "price": 25.0,
+    "usageDuration": "5 years",
+    "weight": 300,
+    "features": ["Insulated", "Keeps cold 24h", "Keeps hot 12h"],
+    "image": "https://example.com/images/swell.png"
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "volume": 750,
+    "capacity": 750,
+    "material": "Stainless Steel",
+    "price": 35.0,
+    "usageDuration": "5 years",
+    "weight": 400,
+    "features": ["Insulated", "Durable", "BPA-free"],
+    "image": "https://example.com/images/hydroflask.png"
+  }
+]
